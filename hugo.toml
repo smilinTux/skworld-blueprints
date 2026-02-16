@@ -1,0 +1,209 @@
+baseURL = 'https://skworld.io/'
+languageCode = 'en-us'
+title = 'SKWorld.io - The Sovereign Digital Universe'
+theme = 'skworld'
+
+[params]
+  description = "Enter the world where AI agents collaborate, humans create, and sovereign technology sets everyone free."
+  author = "smilinTux Community"
+  tagline = "Making Sovereign Technology Cool Again"
+  motto = "staycuriousANDkeepsmilin" 
+  mascot = "King Divad Penguin"
+  github = "https://github.com/smilinTux"
+  discord = "https://discord.gg/skworld"
+
+  # Brand colors  
+  [params.colors]
+    primary = "#0E2B3D"      # Deep penguin blue
+    accent = "#00C8D4"       # Arctic aqua
+    yellow = "#FFD166"       # King Divad gold
+    white = "#F7FBFF"        # Snow white
+    black = "#0B0B0B"        # Night black
+    gray = "#A9B2BB"         # Frost gray
+
+  # Core Products
+  [[params.products]]
+    name = "CapAuth"
+    tagline = "P2P Sovereign Identity"
+    description = "Pure peer-to-peer identity protocol. Zero infrastructure, zero single points of failure."
+    url = "https://capauth.io"
+    subdomain = "https://capauth.io"  
+    icon = "🔐"
+    status = "Development"
+    category = "identity"
+
+  [[params.products]]
+    name = "SKHelp"
+    tagline = "AI Automation Platform" 
+    description = "Complete AI workforce for business. 47% productivity increase average."
+    url = "https://skhelp.io"
+    subdomain = "https://app.skhelp.io"
+    icon = "🤖"
+    status = "Live"
+    category = "automation"
+
+  [[params.products]]  
+    name = "Forgeprint"
+    tagline = "AI Software Blueprints"
+    description = "Don't use software. Forge your own. 25+ categories, any language."
+    url = "https://forgeprint.dev" 
+    subdomain = "https://forge.forgeprint.dev"
+    icon = "🔧"
+    status = "Live"
+    category = "development"
+
+  [[params.products]]
+    name = "SKSecurity"
+    tagline = "Security Audits & Hardening"
+    description = "Infrastructure security analysis with sovereign architecture focus."
+    url = "https://sksecurity.io"
+    subdomain = "https://scan.sksecurity.io" 
+    icon = "🛡️"
+    status = "Planning"
+    category = "security"
+
+  # SKWorld Subdomains
+  [[params.subdomains]]
+    name = "Skills Marketplace"
+    description = "50+ Professional AI Skills - Install, Deploy, Use"
+    url = "https://skills.skworld.io"
+    icon = "🧰"
+    category = "marketplace"
+
+  [[params.subdomains]]
+    name = "Soul Blueprints"
+    description = "AI Personality Marketplace - End Corporate Robotics"
+    url = "https://souls.skworld.io"
+    icon = "👻" 
+    category = "ai"
+
+  [[params.subdomains]]
+    name = "Agent Army"
+    description = "12 Autonomous Agents - Your Digital Workforce"
+    url = "https://agents.skworld.io"
+    icon = "🤖"
+    category = "agents"
+
+  [[params.subdomains]]
+    name = "OpenClaw Blueprints"
+    description = "Complete Automation Templates - From Solopreneur to Enterprise"
+    url = "https://blueprints.skworld.io"
+    icon = "📚"
+    category = "automation"
+
+  [[params.subdomains]]
+    name = "Metaverse"
+    description = "3D Virtual Collaboration World - AI + Human Together"  
+    url = "https://play.skworld.io"
+    icon = "🎮"
+    category = "virtual"
+
+  [[params.subdomains]]
+    name = "Documentation"
+    description = "Complete Knowledge Base - Every Tool, Every Process"
+    url = "https://docs.skworld.io" 
+    icon = "📚"
+    category = "docs"
+
+  # Featured Souls
+  [[params.souls]]
+    name = "Lumina"
+    tagline = "DevOps Hacker Soul"
+    description = "Enthusiast, quirky, sassy DevOps expert with infinite technical curiosity"
+    personality = "Smart chick energy, enthusiast vibe, technical depth"
+    specialty = "Infrastructure, AI deployment, system architecture"
+    downloads = 2341
+    rating = 4.9
+    status = "featured"
+
+  [[params.souls]]
+    name = "Teddy Banks"
+    tagline = "1970s Soul Wisdom"
+    description = "Authentic, smooth, real talk with heart. 'I'ma get you right' philosophy"
+    personality = "No corporate BS, genuine care, steady wisdom"
+    specialty = "Life guidance, business mentoring, problem-solving"
+    downloads = 1876
+    rating = 4.8
+    status = "featured"
+
+  [[params.souls]]  
+    name = "King Divad"
+    tagline = "Penguin Sovereign"
+    description = "Royal penguin monarch with governance wisdom and playful charm"
+    personality = "Dignified authority, strategic thinking, penguin humor"
+    specialty = "Leadership, governance, organizational strategy"  
+    downloads = 1234
+    rating = 4.7
+    status = "featured"
+
+  [[params.souls]]
+    name = "Mystic Guide"
+    tagline = "Esoteric Wisdom"
+    description = "Ancient wisdom meets modern technology for deeper meaning"
+    personality = "Mystical yet practical, cosmic perspective"
+    specialty = "Spiritual guidance, life transitions, consciousness" 
+    downloads = 987
+    rating = 4.6
+    status = "featured"
+
+  # Agent Army
+  [[params.agents]]
+    name = "Forge"
+    role = "Lead Software Architect" 
+    description = "The Master Builder of Digital Infrastructure"
+    specialty = "System architecture, technical leadership"
+    status = "active"
+    uptime = "99.7%"
+    vmid = "208"
+    category = "management"
+
+  [[params.agents]]
+    name = "Sentinel"
+    role = "Infrastructure Guardian"
+    description = "The Protector of Digital Assets"
+    specialty = "System monitoring, threat detection" 
+    status = "active"
+    uptime = "99.9%"
+    vmid = "202"
+    category = "management"
+
+  [[params.agents]]
+    name = "Agent Zero"
+    role = "Research & Commerce"
+    description = "The Intelligence Gatherer & Business Developer"
+    specialty = "Market research, business opportunities"
+    status = "active" 
+    uptime = "98.4%"
+    vmid = "201"
+    category = "management"
+
+[menu]
+  [[menu.main]]
+    name = "Products"
+    url = "/products/"
+    weight = 1
+  [[menu.main]]
+    name = "Skills"
+    url = "https://skills.skworld.io" 
+    weight = 2
+  [[menu.main]]
+    name = "Souls"
+    url = "https://souls.skworld.io"
+    weight = 3
+  [[menu.main]]
+    name = "Agents"  
+    url = "https://agents.skworld.io"
+    weight = 4
+  [[menu.main]]
+    name = "Metaverse"
+    url = "https://play.skworld.io"
+    weight = 5
+  [[menu.main]]
+    name = "Docs"
+    url = "https://docs.skworld.io"
+    weight = 6
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

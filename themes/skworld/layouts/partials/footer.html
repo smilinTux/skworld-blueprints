@@ -1,0 +1,137 @@
+<footer class="bg-night-black text-snow-white py-16">
+    <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            <!-- Brand Column -->
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <span class="text-2xl">🐧</span>
+                    <div>
+                        <div class="font-bold text-lg">SKWorld.io</div>
+                        <div class="text-xs text-arctic-aqua">{{ .Site.Params.tagline }}</div>
+                    </div>
+                </div>
+                <p class="text-sm text-frost-gray mb-4">
+                    The sovereign digital universe where AI agents collaborate, humans create, and sovereign technology sets everyone free.
+                </p>
+                <p class="text-xs text-arctic-aqua font-mono">
+                    {{ .Site.Params.motto }}
+                </p>
+            </div>
+            
+            <!-- Products Column -->
+            <div>
+                <h4 class="font-bold text-arctic-aqua mb-4">Core Products</h4>
+                <ul class="space-y-2 text-sm">
+                    {{ range .Site.Params.products }}
+                    <li>
+                        <a href="{{ .url }}" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">
+                            {{ .icon }} {{ .name }}
+                        </a>
+                    </li>
+                    {{ end }}
+                </ul>
+            </div>
+            
+            <!-- Ecosystem Column -->
+            <div>
+                <h4 class="font-bold text-arctic-aqua mb-4">SKWorld Ecosystem</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://skills.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">🧰 Skills Marketplace</a></li>
+                    <li><a href="https://souls.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">👻 Soul Blueprints</a></li>
+                    <li><a href="https://agents.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">🤖 Agent Army</a></li>
+                    <li><a href="https://blueprints.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">📚 OpenClaw Blueprints</a></li>
+                    <li><a href="https://play.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">🎮 Metaverse</a></li>
+                    <li><a href="https://docs.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">📚 Documentation</a></li>
+                </ul>
+            </div>
+            
+            <!-- Community Column -->
+            <div>
+                <h4 class="font-bold text-arctic-aqua mb-4">Community</h4>
+                <ul class="space-y-2 text-sm mb-6">
+                    <li><a href="{{ .Site.Params.github }}" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">💻 GitHub</a></li>
+                    <li><a href="{{ .Site.Params.discord }}" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">💬 Discord</a></li>
+                    <li><a href="https://git.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">🔗 Git Repository</a></li>
+                    <li><a href="https://cloud.skworld.io" target="_blank" class="text-frost-gray hover:text-snow-white transition-colors">☁️ Cloud Hub</a></li>
+                    <li><a href="mailto:hello@skworld.io" class="text-frost-gray hover:text-snow-white transition-colors">📧 Contact</a></li>
+                </ul>
+                
+                <!-- Stats -->
+                <div class="bg-penguin-blue/30 rounded-lg p-3">
+                    <div class="text-xs text-arctic-aqua font-semibold mb-1">Live Stats</div>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div>
+                            <span class="text-royal-yellow font-bold">50+</span>
+                            <span class="text-frost-gray">Skills</span>
+                        </div>
+                        <div>
+                            <span class="text-royal-yellow font-bold">12</span>
+                            <span class="text-frost-gray">Agents</span>
+                        </div>
+                        <div>
+                            <span class="text-royal-yellow font-bold">4</span>
+                            <span class="text-frost-gray">Products</span>
+                        </div>
+                        <div>
+                            <span class="text-royal-yellow font-bold">24/7</span>
+                            <span class="text-frost-gray">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="border-t border-frost-gray/30 pt-8">
+            <div class="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+                <div class="text-sm text-frost-gray">
+                    © {{ now.Format "2006" }} SKWorld.io • A 
+                    <a href="{{ .Site.Params.github }}" target="_blank" class="text-arctic-aqua hover:text-snow-white transition-colors">smilinTux Community</a> 
+                    Project
+                </div>
+                
+                <div class="flex items-center space-x-6 text-sm">
+                    <a href="/privacy" class="text-frost-gray hover:text-snow-white transition-colors">Privacy</a>
+                    <a href="/terms" class="text-frost-gray hover:text-snow-white transition-colors">Terms</a>
+                    <a href="/security" class="text-frost-gray hover:text-snow-white transition-colors">Security</a>
+                    <a href="/status" class="text-frost-gray hover:text-snow-white transition-colors">Status</a>
+                </div>
+                
+                <div class="flex items-center space-x-2">
+                    <span class="text-xs text-frost-gray">Powered by</span>
+                    <span class="text-royal-yellow">🐧</span>
+                    <span class="text-xs font-mono text-arctic-aqua">{{ .Site.Params.mascot }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Floating Penguin -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="scroll-to-top" class="bg-arctic-aqua hover:bg-royal-yellow text-penguin-blue p-3 rounded-full shadow-lg transition-all duration-200 hover:-translate-y-1 opacity-0 pointer-events-none">
+            🐧
+        </button>
+    </div>
+</footer>
+
+<script>
+// Scroll to top functionality
+const scrollButton = document.getElementById('scroll-to-top');
+
+window.addEventListener('scroll', () => {
+    if (window.pageYOffset > 300) {
+        scrollButton.classList.remove('opacity-0', 'pointer-events-none');
+        scrollButton.classList.add('opacity-100');
+    } else {
+        scrollButton.classList.add('opacity-0', 'pointer-events-none');
+        scrollButton.classList.remove('opacity-100');
+    }
+});
+
+scrollButton.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
+</script>

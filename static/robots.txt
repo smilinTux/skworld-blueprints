@@ -1,0 +1,58 @@
+# SKWorld.io Robots.txt
+
+User-agent: *
+Allow: /
+
+# Priority pages
+Allow: /products/
+Allow: /about/
+
+# Sitemaps
+Sitemap: https://skworld.io/sitemap.xml
+
+# Subdomains
+Sitemap: https://skills.skworld.io/sitemap.xml
+Sitemap: https://souls.skworld.io/sitemap.xml  
+Sitemap: https://agents.skworld.io/sitemap.xml
+Sitemap: https://docs.skworld.io/sitemap.xml
+
+# Product sites
+Sitemap: https://capauth.io/sitemap.xml
+Sitemap: https://skhelp.io/sitemap.xml
+Sitemap: https://forgeprint.dev/sitemap.xml
+Sitemap: https://sksecurity.io/sitemap.xml
+
+# Crawl delay (be nice to our servers)
+Crawl-delay: 1
+
+# Block admin areas (when they exist)
+Disallow: /admin/
+Disallow: /api/internal/
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Allow search engines to index key content
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot  
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+# Block problematic crawlers
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+# Welcome message for humans reading this file
+# 🐧 Hello fellow sovereign technologist!
+# 🌍 Welcome to SKWorld.io - The Sovereign Digital Universe
+# 🚀 Making Sovereign Technology Cool Again
+# ✨ staycuriousANDkeepsmilin

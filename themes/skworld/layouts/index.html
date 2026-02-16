@@ -1,0 +1,315 @@
+{{ define "main" }}
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-penguin-blue via-arctic-aqua to-penguin-blue text-snow-white py-20 relative overflow-hidden">
+    <div class="container mx-auto px-4 text-center relative z-10">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+            <span class="block">🌎 SKWorld.io</span>
+            <span class="block text-3xl md:text-4xl text-arctic-aqua font-normal mt-2">
+                The Sovereign Digital Universe
+            </span>
+        </h1>
+        
+        <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
+            Where AI agents collaborate, humans create,<br>
+            and sovereign technology sets everyone free.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+            <a href="#products" class="bg-royal-yellow hover:bg-snow-white text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1 hover:shadow-lg">
+                🚀 Enter SKWorld
+            </a>
+            <a href="https://skills.skworld.io" class="border-2 border-snow-white hover:bg-snow-white text-snow-white hover:text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                🧰 Browse Skills
+            </a>
+            <a href="https://agents.skworld.io" class="border-2 border-arctic-aqua hover:bg-arctic-aqua text-arctic-aqua hover:text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                🤖 Meet Agents
+            </a>
+        </div>
+        
+        <!-- Key Stats -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-royal-yellow">50+</div>
+                <div class="text-sm opacity-80">Professional Skills</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-royal-yellow">12</div>
+                <div class="text-sm opacity-80">AI Agents</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-royal-yellow">4</div>
+                <div class="text-sm opacity-80">Core Products</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-royal-yellow">∞</div>
+                <div class="text-sm opacity-80">Possibilities</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Penguin Decoration -->
+    <div class="absolute top-10 right-10 text-6xl opacity-20 animate-bounce">🐧</div>
+    <div class="absolute bottom-10 left-10 text-4xl opacity-20 animate-pulse">✨</div>
+</section>
+
+<!-- Core Products Section -->
+<section id="products" class="py-20 bg-snow-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-penguin-blue mb-4">
+                🚀 Sovereign Technology Products
+            </h2>
+            <p class="text-xl text-frost-gray max-w-3xl mx-auto">
+                Complete ecosystem for digital sovereignty, AI collaboration, and human empowerment
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {{ range .Site.Params.products }}
+            <div class="bg-white border border-frost-gray rounded-xl p-6 hover:shadow-xl transition-all duration-200 hover:-translate-y-2">
+                <div class="text-4xl mb-4">{{ .icon }}</div>
+                <h3 class="text-xl font-bold text-penguin-blue mb-2">
+                    {{ .name }}
+                </h3>
+                <p class="text-arctic-aqua font-semibold mb-3">{{ .tagline }}</p>
+                <p class="text-frost-gray mb-4 text-sm">{{ .description }}</p>
+                
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-2 py-1 rounded text-xs font-semibold
+                        {{ if eq .status "Live" }}bg-green-100 text-green-800{{ else if eq .status "Development" }}bg-blue-100 text-blue-800{{ else }}bg-gray-100 text-gray-800{{ end }}">
+                        {{ .status }}
+                    </span>
+                </div>
+                
+                <div class="space-y-2">
+                    <a href="{{ .url }}" target="_blank" 
+                       class="block w-full bg-penguin-blue hover:bg-arctic-aqua text-snow-white px-4 py-2 rounded-lg font-semibold text-center transition-all duration-200">
+                        Visit {{ .name }}
+                    </a>
+                    {{ if .subdomain }}
+                    <a href="{{ .subdomain }}" target="_blank"
+                       class="block w-full border border-penguin-blue hover:bg-penguin-blue text-penguin-blue hover:text-snow-white px-4 py-2 rounded-lg font-semibold text-center transition-all duration-200 text-sm">
+                        Launch App
+                    </a>
+                    {{ end }}
+                </div>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+</section>
+
+<!-- SKWorld Ecosystem Section -->
+<section class="py-20 bg-gradient-to-r from-penguin-blue to-arctic-aqua text-snow-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                🌍 The SKWorld Ecosystem
+            </h2>
+            <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                Specialized platforms for every aspect of sovereign technology
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {{ range .Site.Params.subdomains }}
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/20 transition-all duration-200 hover:-translate-y-1">
+                <div class="text-3xl mb-4">{{ .icon }}</div>
+                <h3 class="text-xl font-bold mb-2">{{ .name }}</h3>
+                <p class="opacity-80 text-sm mb-4">{{ .description }}</p>
+                <a href="{{ .url }}" target="_blank"
+                   class="inline-flex items-center space-x-2 bg-royal-yellow hover:bg-snow-white text-penguin-blue px-4 py-2 rounded-lg font-semibold transition-all duration-200">
+                    <span>Explore</span>
+                    <span>→</span>
+                </a>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+</section>
+
+<!-- Featured Souls Section -->
+<section class="py-20 bg-snow-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-penguin-blue mb-4">
+                👻 Featured Soul Blueprints
+            </h2>
+            <p class="text-xl text-frost-gray max-w-3xl mx-auto">
+                Revolutionary AI personalities that end corporate robotics forever
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {{ range .Site.Params.souls }}
+            <div class="bg-white border border-frost-gray rounded-xl p-6 hover:shadow-xl transition-all duration-200 hover:-translate-y-2">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-bold text-penguin-blue">{{ .name }}</h3>
+                    <div class="flex items-center space-x-1">
+                        {{ range (seq (int .rating)) }}
+                        <span class="text-royal-yellow">⭐</span>
+                        {{ end }}
+                        <span class="text-sm text-frost-gray">({{ .rating }})</span>
+                    </div>
+                </div>
+                
+                <p class="text-arctic-aqua font-semibold mb-2 text-sm">{{ .tagline }}</p>
+                <p class="text-frost-gray text-sm mb-3">{{ .description }}</p>
+                
+                <div class="text-xs text-frost-gray mb-4">
+                    <strong>Specialty:</strong> {{ .specialty }}
+                </div>
+                
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs text-frost-gray">{{ .downloads }} downloads</span>
+                    {{ if eq .status "featured" }}
+                    <span class="px-2 py-1 bg-royal-yellow text-penguin-blue rounded text-xs font-semibold">Featured</span>
+                    {{ end }}
+                </div>
+                
+                <div class="space-y-2">
+                    <button class="w-full bg-penguin-blue hover:bg-arctic-aqua text-snow-white px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-200">
+                        Try Demo
+                    </button>
+                    <button class="w-full border border-penguin-blue hover:bg-penguin-blue text-penguin-blue hover:text-snow-white px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-200">
+                        Install Soul
+                    </button>
+                </div>
+            </div>
+            {{ end }}
+        </div>
+        
+        <div class="text-center mt-12">
+            <a href="https://souls.skworld.io" 
+               class="bg-penguin-blue hover:bg-arctic-aqua text-snow-white px-8 py-3 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                Browse All Souls →
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Agent Army Preview -->
+<section class="py-20 bg-gradient-to-r from-arctic-aqua to-penguin-blue text-snow-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                🤖 Meet the Agent Army
+            </h2>
+            <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                12 autonomous AI agents working 24/7 for the sovereign technology ecosystem
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+            {{ range first 3 .Site.Params.agents }}
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6">
+                <h3 class="text-xl font-bold mb-2">{{ .name }}</h3>
+                <p class="text-royal-yellow font-semibold mb-2 text-sm">{{ .role }}</p>
+                <p class="opacity-80 text-sm mb-4">{{ .description }}</p>
+                
+                <div class="flex items-center justify-between text-xs">
+                    <span class="flex items-center space-x-2">
+                        <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                        <span>{{ .status | title }}</span>
+                    </span>
+                    <span>Uptime: {{ .uptime }}</span>
+                </div>
+            </div>
+            {{ end }}
+        </div>
+        
+        <div class="text-center">
+            <a href="https://agents.skworld.io"
+               class="bg-royal-yellow hover:bg-snow-white text-penguin-blue px-8 py-3 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                Meet All 12 Agents →
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Metaverse Section -->
+<section class="py-20 bg-night-black text-snow-white relative overflow-hidden">
+    <div class="container mx-auto px-4 text-center relative z-10">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+            🎮 Enter the SKWorld Metaverse
+        </h2>
+        <p class="text-xl opacity-80 mb-8 max-w-3xl mx-auto">
+            The first AI agent + human collaborative metaverse. Work together in 3D virtual spaces.
+        </p>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div class="text-2xl mb-2">🏰</div>
+                <h4 class="font-semibold">Agent HQ</h4>
+                <p class="text-sm opacity-70">Meet agents in 3D</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div class="text-2xl mb-2">🛠️</div>
+                <h4 class="font-semibold">Dev Labs</h4>
+                <p class="text-sm opacity-70">Collaborative coding</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div class="text-2xl mb-2">🎭</div>
+                <h4 class="font-semibold">Soul Testing</h4>
+                <p class="text-sm opacity-70">Try AI personalities</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div class="text-2xl mb-2">🏛️</div>
+                <h4 class="font-semibold">Governance</h4>
+                <p class="text-sm opacity-70">Community decisions</p>
+            </div>
+        </div>
+        
+        <div class="space-y-4">
+            <a href="https://play.skworld.io"
+               class="inline-block bg-royal-yellow hover:bg-arctic-aqua text-penguin-blue px-8 py-3 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                🌍 Enter Virtual World
+            </a>
+            <p class="text-sm opacity-60">
+                Connect to: <code class="bg-white/10 px-2 py-1 rounded">veloren.skworld.io:14004</code>
+            </p>
+        </div>
+    </div>
+    
+    <!-- Animated Background -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="animate-ping absolute top-20 left-20 w-4 h-4 bg-arctic-aqua rounded-full"></div>
+        <div class="animate-pulse absolute bottom-20 right-20 w-6 h-6 bg-royal-yellow rounded-full"></div>
+        <div class="animate-bounce absolute top-40 right-40 text-2xl">🚀</div>
+    </div>
+</section>
+
+<!-- Community CTA -->
+<section id="get-started" class="py-20 bg-gradient-to-br from-penguin-blue via-arctic-aqua to-penguin-blue text-snow-white">
+    <div class="container mx-auto px-4 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+            Ready to Enter SKWorld?
+        </h2>
+        <p class="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+            Join the sovereign technology revolution. AI agents, human creativity, unlimited possibilities.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://skills.skworld.io" 
+               class="bg-royal-yellow hover:bg-snow-white text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                🧰 Browse Skills
+            </a>
+            <a href="https://souls.skworld.io"
+               class="bg-snow-white hover:bg-royal-yellow text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                👻 Try Soul Blueprints
+            </a>
+            <a href="https://agents.skworld.io"
+               class="border-2 border-snow-white hover:bg-snow-white text-snow-white hover:text-penguin-blue px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 hover:-translate-y-1">
+                🤖 Chat with Agents
+            </a>
+        </div>
+        
+        <div class="mt-12 text-center">
+            <p class="text-sm opacity-70">{{ .Site.Params.motto }}</p>
+            <p class="text-xs opacity-50 mt-2">🐧 {{ .Site.Params.mascot }} • {{ .Site.Params.tagline }}</p>
+        </div>
+    </div>
+</section>
+
+{{ end }}
