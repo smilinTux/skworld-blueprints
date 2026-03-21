@@ -361,7 +361,7 @@ MIT License - See [LICENSE](https://github.com/mufeedvh/code2prompt/blob/master/
 
 ---
 
-**Forgeprint Tier**: 2 (Professional)  
+**SKForge Tier**: 2 (Professional)  
 **Category**: Developer Tools  
 **Generated**: 2026-02-16
 

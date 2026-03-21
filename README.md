@@ -1,4 +1,4 @@
-# 🔧 Forgeprint - AI-Native Software Blueprints
+# 🔧 SKForge - AI-Native Software Blueprints
 
 **SKWorld.io Subdomain - Under Development**
 
