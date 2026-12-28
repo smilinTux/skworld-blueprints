@@ -44,7 +44,7 @@ team-blueprints/
 ```
 
 ### The Context Conflation Incident
-**What happened**: Almost sent personal empire details to SKGentis business channel
+**What happened**: Almost sent personal details to a business channel
 **Fix**: Always run `./skills/context-separation/scripts/validate-message.sh` before posting
 **Rule**: Business → Personal = FORBIDDEN. Personal → Business = FORBIDDEN.
 
@@ -105,10 +105,8 @@ git push
 ```
 
 ### Contact
-- **Chef**: @chefboyrdave21 (Telegram), chefboyrdave2.1@gmail.com
-- **Casey**: @mr_arketech (Operationors AI, affidavits)
-- **JZ**: @JZ_tRank (SKGentis trustee)
-- **Luna**: @LunaLioness (SKGentis trustee)
+- **Alice**: @alice_example (primary human)
+- **Bob**: @bob_example (project partner)
 
 ---
 *Last updated: 2026-02-18*
