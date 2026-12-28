@@ -170,10 +170,8 @@ curl -s http://192.168.0.100:11434/api/tags
 ### Key Contacts
 | Name | Handle | Context |
 |------|--------|---------|
-| Chef | @chefboyrdave21 | Primary human |
-| Casey | @mr_arketech | Operationors AI, affidavits |
-| JZ | @JZ_tRank | SKGentis trustee |
-| Luna | @LunaLioness | SKGentis trustee |
+| Alice | @alice_example | Primary human |
+| Bob | @bob_example | Project partner |
 
 ---
 
